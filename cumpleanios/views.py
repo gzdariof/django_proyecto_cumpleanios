@@ -2,7 +2,7 @@ from django.shortcuts import render
 from datetime import datetime, date
 
 # Create your views here.
-def calcular_cumpleanos(request):
+def calcular_cumpleanios(request):
     contexto = {}
 
     if request.method == 'POST':
