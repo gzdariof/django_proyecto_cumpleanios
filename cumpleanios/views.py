@@ -35,4 +35,4 @@ def calcular_cumpleanios(request):
                 'cuenta_regresiva': list(range(edad, -1, -1)) if es_cumpleanios else []
             })
 
-    return render(request, 'cumpleanos/index.html', contexto)
+    return render(request, 'cumpleanios/index.html', contexto)
