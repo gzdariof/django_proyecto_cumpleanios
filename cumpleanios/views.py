@@ -24,15 +24,15 @@ def calcular_cumpleanios(request):
                 edad -= 1
 
             # Verificar si hoy es su cumpleaños (mismo día y mes)
-            es_cumpleanos = (hoy.day == fecha_nac.day) and (hoy.month == fecha_nac.month)
+            es_cumpleanios = (hoy.day == fecha_nac.day) and (hoy.month == fecha_nac.month)
 
             contexto.update({
                 'procesado': True,
                 'nombre': nombre,
                 'edad': edad,
-                'es_cumpleanos': es_cumpleanos,
+                'es_cumpleanios': es_cumpleanios,
                 # Generar lista descendente desde la edad hasta 0 si cumple años hoy
-                'cuenta_regresiva': list(range(edad, -1, -1)) if es_cumpleanos else []
+                'cuenta_regresiva': list(range(edad, -1, -1)) if es_cumpleanios else []
             })
 
     return render(request, 'cumpleanos/index.html', contexto)
